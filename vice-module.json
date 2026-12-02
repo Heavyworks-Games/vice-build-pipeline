@@ -1,0 +1,32 @@
+{
+  "id": "build-pipeline",
+  "name": "Build Pipeline",
+  "version": "0.1.0",
+  "description": "One click from code to players: version, Unity build, tests, patch notes from git, Steam upload, Discord post and a notification — as one run you can watch and stop.",
+  "author": "HeavyWorks Games",
+  "icon": "icon.svg",
+  "repository": "https://github.com/Heavyworks-Games/vice-build-pipeline",
+  "backend": "backend.js",
+  "ui": {
+    "entry": "ui/index.html",
+    "title": "Build Pipeline"
+  },
+  "titlebar": {
+    "title": "Build Pipeline"
+  },
+  "permissions": [
+    "filesystem",
+    "shell",
+    "notifications",
+    "network",
+    "terminal"
+  ],
+  "uses": [
+    "unity",
+    "steampipe-uploader",
+    "agent-tools"
+  ],
+  "engines": {
+    "vice": ">=0.1.0"
+  }
+}
